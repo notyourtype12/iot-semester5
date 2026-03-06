@@ -9,7 +9,7 @@ Sistem ini menggunakan metode **Backpropagation Neural Network** untuk mempelaja
 # 🖥️ Preview Sistem (Laravel)
 
 ### Dashboard
-Dashboard![alt text](https://github.com/notyourtype12/iot-semester5/blob/main/public/assets/img/screenshot_6936cc15c9fd7.jpg?raw=true)
+![alt text](https://github.com/notyourtype12/iot-semester5/blob/main/public/assets/img/screenshot_6936cc15c9fd7.jpg?raw=true)
 
 ---
 
