@@ -35,11 +35,6 @@ Sistem ini menggunakan metode **Backpropagation Neural Network** untuk mempelaja
 - Camera Module / Webcam
 - Motor Servo / Aktuator Pemilah
 
-### Frontend
-- Blade Template (Laravel)
-- Bootstrap
-- JavaScript / AJAX
-
 ---
 
 ## 🏗️ Arsitektur Sistem
@@ -77,6 +72,3 @@ Sistem terdiri dari beberapa komponen utama:
 - Mikrokontroler IoT untuk mengendalikan aktuator pemilah tomat
 
 ---
-
-## 👨‍💻 Pengembang
-Project ini dikembangkan sebagai bagian dari penelitian / tugas akhir pada bidang **Internet of Things dan Machine Learning dalam Pertanian Cerdas**.
