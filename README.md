@@ -1,59 +1,82 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🍅 IoT Tomato Sorting System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Perancangan Sistem IoT Klasifikasi Grading Tomat Sayur (*Solanum lycopersicum*) bertujuan menghadirkan proses penyortiran tomat yang lebih modern, efisien, dan bebas dari penilaian subjektif. Kamera digunakan untuk menangkap citra setiap tomat, lalu data visual tersebut diproses sebagai dasar penentuan kualitas. Melalui pendekatan ini, proses sortir yang sebelumnya lambat dan kurang konsisten dapat ditingkatkan menjadi lebih cepat dan stabil.
 
-## About Laravel
+Sistem ini menggunakan metode **Backpropagation Neural Network** untuk mempelajari pola kualitas dari data pelatihan dan mengklasifikasikan tomat ke dalam grade yang sesuai. Hasil klasifikasi kemudian dikirim melalui jaringan **Internet of Things (IoT)** ke perangkat pengendali sehingga proses pemilahan dapat berlangsung secara otomatis dan real-time. Dengan integrasi teknologi ini, sistem mampu memberikan kinerja yang lebih cepat, akurat, dan efisien.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+# 🖥️ Preview Sistem (Laravel)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### Dashboard
+Dashboard![alt text](https://github.com/notyourtype12/iot-semester5/blob/main/public/assets/img/screenshot_6936cc15c9fd7.jpg?raw=true)
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 🎯 Tujuan Sistem
+- Mengotomatisasi proses penyortiran tomat.
+- Mengurangi subjektivitas dalam penilaian kualitas tomat.
+- Meningkatkan kecepatan dan konsistensi proses grading.
+- Mengintegrasikan sistem klasifikasi dengan perangkat IoT secara real-time.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## ⚙️ Teknologi yang Digunakan
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Backend
+- Laravel
+- MySQL
 
-### Premium Partners
+### Machine Learning
+- Backpropagation Neural Network
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### IoT & Hardware
+- ESP32 / Mikrokontroler
+- Camera Module / Webcam
+- Motor Servo / Aktuator Pemilah
 
-## Contributing
+### Frontend
+- Blade Template (Laravel)
+- Bootstrap
+- JavaScript / AJAX
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## 🏗️ Arsitektur Sistem
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Alur kerja sistem:
 
-## Security Vulnerabilities
+1. Kamera menangkap citra tomat pada jalur konveyor.
+2. Citra diproses untuk mendapatkan fitur visual tomat.
+3. Sistem melakukan klasifikasi menggunakan metode Backpropagation.
+4. Tomat dikategorikan ke dalam beberapa grade (misal: Grade A, B, C).
+5. Hasil klasifikasi dikirim melalui jaringan IoT.
+6. Mikrokontroler mengaktifkan aktuator untuk memisahkan tomat sesuai grade.
+7. Data hasil klasifikasi disimpan pada database dan dapat dimonitor melalui web Laravel.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 📊 Fitur Sistem
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Dashboard Monitoring
+Menampilkan informasi jumlah tomat yang telah disortir serta statistik hasil klasifikasi.
+
+### Data Hasil Klasifikasi
+Menyimpan data hasil klasifikasi tomat berdasarkan grade yang dihasilkan sistem.
+
+### Integrasi IoT
+Menghubungkan sistem klasifikasi dengan perangkat mikrokontroler untuk proses pemilahan otomatis.
+
+## 📷 Komponen Sistem
+
+Sistem terdiri dari beberapa komponen utama:
+
+- Kamera untuk menangkap citra tomat
+- Model klasifikasi berbasis Backpropagation
+- Server Laravel untuk pengolahan data dan monitoring
+- Mikrokontroler IoT untuk mengendalikan aktuator pemilah tomat
+
+---
+
+## 👨‍💻 Pengembang
+Project ini dikembangkan sebagai bagian dari penelitian / tugas akhir pada bidang **Internet of Things dan Machine Learning dalam Pertanian Cerdas**.
