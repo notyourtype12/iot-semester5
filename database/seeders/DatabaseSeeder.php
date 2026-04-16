@@ -20,7 +20,8 @@ class DatabaseSeeder extends Seeder
         User::factory()->create([
             'name' => 'Test User',
             'email' => 'test@example.com',
-            'password' => '$2y$12$7aSNo38N4DByfhw3Bp1pLeg510fasFf9mqZoX6YDB2CzGA1K6NQuC', //(password123)
+            'password' => '$2y$12$7aSNo38N4DByfhw3Bp1pLeg510fasFf9mqZoX6YDB2CzGA1K6NQuC',
+            //(password123)
         ]);
     }
 }

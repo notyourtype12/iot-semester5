@@ -42,6 +42,7 @@ class History extends Model
     public static function hitungGrade($grade)
     {
         return self::where('grade', $grade)->count();
+        // test
     }
 
 }
